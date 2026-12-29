@@ -1,9 +1,9 @@
 {
   "upstream_repository": "Loyalsoldier/v2ray-rules-dat",
-  "upstream_tag": "202612272203",
-  "upstream_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612272203",
+  "upstream_tag": "202612290344",
+  "upstream_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612290344",
   "patch": "CN minus HK (IPv4 and IPv6)",
-  "patch_commit": "0a2245806c2baa5d060d1ab9d226085056eb2eec",
+  "patch_commit": "b7a46eeb33ec2ca3212c87660c302850e8a9990e",
   "upstream_geoip_sha256": "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc",
   "patched_geoip_sha256": "0dcbc7d75f920860bcfeaf4c36b7e2ec2b3f719284adcc172a3cd9b70377c172",
   "removed_ipv4_addresses": 40385,
